@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login — Smart Shop</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header compact">
+      <div class="brand">
+        <span class="brand-mark">EC</span>
+        <div>
+          <h1>Smart Shop</h1>
+          <p>Login to access your dashboard.</p>
+        </div>
+      </div>
+      <nav>
+        <a class="button-outline" href="/">Home</a>
+        <a class="button" href="/register">Register</a>
+      </nav>
+    </header>
+
+    <main class="form-page">
+      <section class="form-card">
+        <span class="eyebrow">Welcome Back</span>
+        <h2>Login to your account</h2>
+        <form method="POST">
+          <label>
+            Username
+            <input name="username" placeholder="Enter your username" required>
+          </label>
+          <label>
+            Password
+            <input type="password" name="password" placeholder="Enter your password" required>
+          </label>
+          <button type="submit">Login</button>
+        </form>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
